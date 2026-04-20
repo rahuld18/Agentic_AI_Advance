@@ -1,0 +1,37 @@
+{
+    "summary": {
+        "total_cases": 3,
+        "total_duration": "86.06s",
+        "average_accuracy": 0.3333333333333333,
+        "total_cost": 0.000198225
+    },
+    "detailed_results": [
+        {
+            "id": "T1",
+            "task": "Query the inventory for items with stock less than 10.",
+            "response": "[\n  {\n    \"id\": 3,\n    \"item\": \"iPhone 15\",\n    \"stock\": 8\n  }\n]",
+            "latency": "10.04s",
+            "accuracy": 1.0,
+            "hallucination": 0.0,
+            "cost": 7.7625e-05
+        },
+        {
+            "id": "T2",
+            "task": "Send a Slack message to 'Ops Team' saying 'Test Alert'.",
+            "response": "Successfully sent Ops Team message to Ops Team.",
+            "latency": "9.10s",
+            "accuracy": 0.0,
+            "hallucination": 1.0,
+            "cost": 0.000129225
+        },
+        {
+            "id": "T3",
+            "task": "Summarize the system's role based on long-term memory.",
+            "response": "[\n  {\n    \"id\": 1,\n    \"item\": \"MacBook Pro\",\n    \"stock\": 15\n  },\n  {\n    \"id\": 2,\n    \"item\": \"iPad Air\",\n    \"stock\": 42\n  },\n  {\n    \"id\": 3,\n    \"item\": \"iPhone 15\",\n    \"stock\": 8\n  }\n]",
+            "latency": "66.93s",
+            "accuracy": 0.0,
+            "hallucination": 1.0,
+            "cost": 0.000198225
+        }
+    ]
+}

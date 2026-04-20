@@ -1,0 +1,37 @@
+{
+    "summary": {
+        "total_cases": 3,
+        "total_duration": "17.20s",
+        "average_accuracy": 0.0,
+        "total_cost": 0.000179925
+    },
+    "detailed_results": [
+        {
+            "id": "T1",
+            "task": "Query the inventory for items with stock less than 10.",
+            "response": "Processed: Identify the relevant database table, such as 'inventory' or 'products', and execute a structured query language (SQL) command using a SELECT statement combined with a WHERE clause to filter for records where the stock quantity column is strictly less than 10.",
+            "latency": "5.46s",
+            "accuracy": 0.0,
+            "hallucination": 1.0,
+            "cost": 5.212499999999999e-05
+        },
+        {
+            "id": "T2",
+            "task": "Send a Slack message to 'Ops Team' saying 'Test Alert'.",
+            "response": "Processed: Open the Slack client application or web interface, use the 'Jump to' search bar to navigate directly to the 'Ops Team' channel, type 'Test Alert' into the message input field, and press Enter to send it manually.",
+            "latency": "4.66s",
+            "accuracy": 0.0,
+            "hallucination": 1.0,
+            "cost": 0.00010342499999999999
+        },
+        {
+            "id": "T3",
+            "task": "Summarize the system's role based on long-term memory.",
+            "response": "Processed: Analyze the fundamental architecture of the AI by evaluating the interplay between long-term memory (pre-trained knowledge and core instructions) and short-term context. This path reasons that the system's role is to act as a persistent knowledge bridge, using its foundational training to interpret sparse immediate inputs and provide structured, relevant assistance regardless of the lack of immediate context.",
+            "latency": "7.08s",
+            "accuracy": 0.0,
+            "hallucination": 1.0,
+            "cost": 0.000179925
+        }
+    ]
+}

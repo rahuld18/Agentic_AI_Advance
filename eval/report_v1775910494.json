@@ -1,0 +1,22 @@
+{
+    "summary": {
+        "total_cases": 3,
+        "total_duration": "62.53s",
+        "average_accuracy": 0.0,
+        "total_cost": 0
+    },
+    "detailed_results": [
+        {
+            "id": "T1",
+            "error": "'prompt_token_count'"
+        },
+        {
+            "id": "T2",
+            "error": "'prompt_token_count'"
+        },
+        {
+            "id": "T3",
+            "error": "'prompt_token_count'"
+        }
+    ]
+}

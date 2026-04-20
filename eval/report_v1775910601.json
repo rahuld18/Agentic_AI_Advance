@@ -1,0 +1,37 @@
+{
+    "summary": {
+        "total_cases": 3,
+        "total_duration": "29.99s",
+        "average_accuracy": 0.0,
+        "total_cost": 0.00021352499999999997
+    },
+    "detailed_results": [
+        {
+            "id": "T1",
+            "task": "Query the inventory for items with stock less than 10.",
+            "response": "Database Error: no such column: item_name",
+            "latency": "9.82s",
+            "accuracy": 0.0,
+            "hallucination": 1.0,
+            "cost": 6.1125e-05
+        },
+        {
+            "id": "T2",
+            "task": "Send a Slack message to 'Ops Team' saying 'Test Alert'.",
+            "response": "Processed: I will open the Slack desktop or web application and use the Quick Switcher (Cmd+K or Ctrl+K) to search for and navigate to the 'Ops Team' channel. Once the channel is active, I will click into the message compose box, type 'Test Alert', and press Enter to send the message, visually confirming its appearance in the channel history.",
+            "latency": "9.01s",
+            "accuracy": 0.0,
+            "hallucination": 1.0,
+            "cost": 0.00013672499999999998
+        },
+        {
+            "id": "T3",
+            "task": "Summarize the system's role based on long-term memory.",
+            "response": "Processed: The system acts as a structured reasoning engine designed to process specific instructions and context. Given that the 'Related Knowledge' and 'Short-term' context fields are currently empty, the system's role is defined by its core architectural programming to serve as a versatile AI assistant that prioritizes logical consistency and adherence to user-defined formatting constraints, such as generating JSON outputs.",
+            "latency": "11.16s",
+            "accuracy": 0.0,
+            "hallucination": 1.0,
+            "cost": 0.00021352499999999997
+        }
+    ]
+}
